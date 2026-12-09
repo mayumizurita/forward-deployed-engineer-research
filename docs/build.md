@@ -23,7 +23,7 @@
 ## What stays the same and what changes
 
 - **Same in both:** every word, image and link. Both versions read one content file (`src/content.js`) and use the same components (`ProjectCard`, `CaseStudy`, `Resume` …). Both have a navy header with LinkedIn, GitHub and résumé icons, a one-line intro, "Selected work" with large screenshots, an About section below it with the target role, and a contact section. How the site was made is one line in the footer, with details here.
-- **Changes:** Version B shows the home page first and gives About, each case study and the résumé their own pages. Navigation uses one piece of React **state** (the current page), and the screen is drawn from it. Version A puts everything on one scrolling page with jump links.
+- **Changes:** Version B has a header with Home · About · Projects · Résumé. Projects opens a Projects page, and each project opens its own page. Navigation uses one piece of React **state** (the current page), and the screen is drawn from it. Version A keeps the intro, work, About and résumé on one scrolling page with jump links; only the case studies open as their own pages (changed December 9 at my request, so readers don't scroll past everything to reach project details).
 
 ## Professor's portfolio checklist
 

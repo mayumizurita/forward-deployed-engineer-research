@@ -22,7 +22,7 @@
 
 ## What stays the same and what changes
 
-- **Same in both:** every word, image and link. Both versions read one content file (`src/content.js`) and use the same components (`ProjectCard`, `CaseStudy`, `Resume` …). Both have a navy header with LinkedIn, GitHub and résumé icons, a one-line intro, "Selected work" with large screenshots, an About section below it with the target role, and a contact section. How the site was made is one line in the footer, with details here.
+- **Same in both:** every word, image and link. Both versions read one content file (`src/content.js`) and use the same components (`ProjectRow`, `CaseStudy`, `Resume` …). Both have a navy header with LinkedIn, GitHub and résumé icons; a hero with my headshot, one-line intro, **Download résumé (PDF)** and LinkedIn/GitHub links; a quiet skills strip; **Featured Projects** with large screenshots, a Finished/In progress badge, who-did-what tags and **Live site** / **View code** buttons; an About section with my photo at work and the target role; a **Get in touch** section; and a navy footer with my name, the year and profile icons.
 - **Changes:** Version B has a header with Home · About · Projects · Résumé. Projects opens a Projects page, and each project opens its own page. Navigation uses one piece of React **state** (the current page), and the screen is drawn from it. Version A keeps the intro, work, About and résumé on one scrolling page with jump links; only the case studies open as their own pages (changed December 9 at my request, so readers don't scroll past everything to reach project details).
 
 ## Professor's portfolio checklist
@@ -34,36 +34,40 @@
 | Group case study: site/repository, actual contribution | FixWise case study, labeled **In progress**; my contribution is **Pending** until my second version is done |
 | Portfolio source | Header, footer and contact links to the portfolio repository |
 | GitHub, LinkedIn, readable résumé | Header icons, About, Résumé page and PDF (public version without phone or email) |
-| Contact and review | LinkedIn message; classmate test in issue #1, retest in Improve |
+| Contact and review | **Get in touch** section (LinkedIn message, or a public GitHub issue for site feedback); classmate test in issue #1, retest in Improve |
 
 ## What I built and how AI helped
 
 | | |
 | --- | --- |
-| **Me** | Chose the target role and the Pace task that shapes the site; chose home page + separate pages; picked the three words, the About section, the header icons and more images (from my professor's guidance); wrote the introduction; reviewed the first build and chose the redesign (fewer boxes and words, Poppins + Inter, navy and coral); supplied the résumé; created the GitHub repository and turned on Pages. |
-| **AI (Claude)** | Wrote the React code for both versions, the About draft (from my résumé), the automated checks and this record. Took screenshots of my projects for the cards. |
-| **Not done yet** | My photo (placeholder "MZ" for now); FixWise contribution; editing the AI-drafted About text. |
+| **Me** | Chose the target role and the Pace task that shapes the site; chose home page + separate pages; picked the three words, the About section, the header icons and more images (from my professor's guidance); wrote the introduction; supplied my résumé, headshot and work photo; reviewed the first build and chose the redesign (fewer boxes and words, Poppins + Inter, navy and coral); asked for the Projects page, separate case-study pages in Version A, the Get in touch section (modeled on my professor's site), the skills strip, badges, buttons, footer and the "Featured Projects" heading; created the GitHub repository and turned on Pages. |
+| **AI (Claude)** | Wrote the React code for both versions, the About and Get in touch drafts (I approved them), the automated checks and this record. Took screenshots of my projects, cropped and compressed my photos. |
+| **Not done yet** | FixWise contribution (my second version is in progress). |
 
 ## Check results
 
-Automated checks run by the AI on December 9, 2026 in Chromium against the built site (`npm run check`). The GitHub Actions workflow reruns them before every publish.
+Automated checks run by the AI on December 9, 2026 in Chromium against the built site (`npm run check`, 39 checks). The GitHub Actions workflow reruns them before every publish, so a failing check blocks the update.
 
 | Check (from the Plan) | Version A | Version B |
 | --- | --- | --- |
-| Intro names major, school and internship goal | Pass | Pass |
+| Intro names major, school and class year | Pass | Pass |
 | Target role and Pace task shown | Pass | Pass |
-| T-shirt case study reachable in one click | Pass | Pass |
-| FixWise labeled in progress, contribution pending | Pass | Pass |
+| T-shirt case study opens as its own page | Pass | Pass |
+| FixWise labeled in progress, my part "coming soon" | Pass | Pass |
+| Header **Projects** opens a Projects page; FixWise opens from it | — | Pass |
 | Résumé reachable from navigation; no phone or email on the site | Pass | Pass |
-| LinkedIn, GitHub, all 3 repositories and résumé PDF linked | Pass | Pass |
-| Résumé PDF loads | Pass | Pass |
+| Every project: status badge, who-did-what tags, Live site and View code | Pass | Pass |
+| Hero: LinkedIn and GitHub links, Download résumé (PDF); skills strip shown | Pass | Pass |
+| Get in touch links to LinkedIn and GitHub issues | Pass | Pass |
+| Footer: name, year, LinkedIn and GitHub icons | Pass | Pass |
+| LinkedIn, GitHub, all 3 repositories and résumé PDF linked; PDF loads | Pass | Pass |
 | Keyboard: skip link first, then Tab through links in order | Pass | Pass |
 | Accessibility scan (axe, WCAG 2.1 AA) | Pass | Pass |
 | No page errors | Pass | Pass |
 | Phone 375 px: no sideways scrolling; name and intro on the first screen | Pass | Pass |
-| Phone: FixWise code link visible in its case study | Pass | Pass |
+| Phone: FixWise "View code" visible in its case study | Pass | Pass |
 
-Published site opened in a browser on December 9: both versions load, all images show, the résumé PDF opens. A passing accessibility scan is not full accessibility proof.
+Published site opened in a browser on December 9 after each update: both versions load, all images (including my headshot and work photo) show, the résumé PDF opens. A passing accessibility scan is not full accessibility proof.
 
 **Classmate test (no coaching):** *Pending.* Task in [issue #1](https://github.com/mayumizurita/portfolio/issues/1): find both projects, my part and my résumé, then open my profiles and code, in both versions.
 

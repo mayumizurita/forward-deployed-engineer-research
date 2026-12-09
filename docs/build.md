@@ -75,4 +75,6 @@ Published site opened in a browser on December 9 after each update: both version
 
 **Version B (home page + separate pages)**, as planned. A recruiter can open just the project they care about, and each page is short on a phone. *To confirm after the classmate test.*
 
+**Next:** [Portfolio Improve](./improve.md).
+
 [Portfolio plan](./plan.md) · [Back to overview](./index.md)

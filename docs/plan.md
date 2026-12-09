@@ -46,20 +46,18 @@ Clean and professional: white background, one dark text color, one accent color,
 
 - **Home:** role, short intro, project cards, links.
 - **T-shirt store case study (Cotton Fold):** customer, competitor-based design choice, both versions, demo order check, what changed after testing.
-- **FixWise case study:** customer and goal, my contribution, a teammate's change I checked. *To do: add my FixWise contribution.* Labeled **In progress** until the group project is finished; I will update the same page.
+- **FixWise case study:** customer and goal, my contribution, a teammate's change I checked. *To do (later): add my FixWise contribution once the group project is finished.* Labeled **In progress** until the group project is finished; I will update the same page.
 - **Résumé:** web version plus PDF. Phone number and personal email are left off the public site.
 - **Links:** GitHub, LinkedIn, and the T-shirt, FixWise and portfolio repositories.
 - **Not on the site:** my full career reflection stays private in Canvas.
 
 ## One React idea, using my site
 
-*Draft for me to revise after watching the [React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44).*
+**The idea that stood out to me from the [React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44): UI as a function of state.** Instead of changing the page by hand step by step, you describe what the page should look like for any given state, and React redraws it whenever the state changes.
 
-A **component** is a reusable piece of a page. On my portfolio, a `ProjectCard` component shows a project's title, customer, one-line result and links. I write it once and use it three times: T-shirt store, FixWise and this research site. If I change the card's design, all three update together.
+**On my T-shirt store:** the state is the selected size, the quantity and the bag. When a shopper picks size M and quantity 2, the price total, the bag count and the "Place order" button all update from that state. I don't update each one separately.
 
-**State** is information that can change. On my T-shirt store, the selected size and quantity are state: when the shopper picks size M and quantity 2, the total updates. On the portfolio, a filter such as "Show: All / Individual / Group" would be state.
-
-*To do: add one idea from the documentary in my own words, such as why React was built or what surprised me.*
+**On my portfolio:** a `ProjectCard` **component** (a reusable piece of a page) shows each project's title, customer, result and links; I write it once and use it for the T-shirt store, FixWise and this research site. A filter, "Show: All / Individual / Group", is **state**. The list of cards on screen is a function of that state: change the filter and the same cards are redrawn to match. FixWise's card reads its "In progress" label from the same data, so updating the project later updates the card everywhere.
 
 ## AI review, one decision at a time
 

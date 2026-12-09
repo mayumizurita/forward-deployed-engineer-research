@@ -16,19 +16,20 @@
 
 - **Reader:** an internship recruiter or engineer skimming for a couple of minutes, often on a phone.
 - **Three words a recruiter should leave with:** professional, understanding (of information systems), educated.
-- **Archetype:** Sage, meaning clear explanations before claims. Calm layout, serif headings, white background with teal and warm sand accents.
+- **Archetype:** Sage, meaning clear explanations before claims.
+- **Look (redesigned December 9 after my review):** navy #1B2A4A and warm coral #E8735A on a warm off-white #FBF7F3; Poppins headings and Inter text; no boxed sections, short text and open space. I asked for this because the first build looked AI-made: too many boxes, too much text, too crowded.
 - **Honest persuasion:** *authority* comes from real projects with working links and checks, not from calling myself an expert. *Reciprocity* comes from short case studies and process notes offered before asking for contact.
 
 ## What stays the same and what changes
 
-- **Same in both:** every word, image and link. Both versions read one content file (`src/content.js`) and use the same components (`ProjectCard`, `CaseStudy`, `Resume` …). Both have a header with LinkedIn, GitHub and résumé icon links, a quick-facts strip, "Explore my work" project cards, an About me section below them, the target role, how the site was made, and contact links.
+- **Same in both:** every word, image and link. Both versions read one content file (`src/content.js`) and use the same components (`ProjectCard`, `CaseStudy`, `Resume` …). Both have a navy header with LinkedIn, GitHub and résumé icons, a one-line intro, "Selected work" with large screenshots, an About section below it with the target role, and a contact section. How the site was made is one line in the footer, with details here.
 - **Changes:** Version B shows the home page first and gives About, each case study and the résumé their own pages. Navigation uses one piece of React **state** (the current page), and the screen is drawn from it. Version A puts everything on one scrolling page with jump links.
 
 ## Professor's portfolio checklist
 
 | Item | Where |
 | --- | --- |
-| Introduction: study, interests, next opportunity | Home intro and quick facts (both) |
+| Introduction: study, interests, next opportunity | Home intro and About (both) |
 | T-shirt case study: working site, repository, choices, checks | Cotton Fold case study |
 | Group case study: site/repository, actual contribution | FixWise case study, labeled **In progress**; my contribution is **Pending** until my second version is done |
 | Portfolio source | Header, footer and contact links to the portfolio repository |
@@ -39,7 +40,7 @@
 
 | | |
 | --- | --- |
-| **Me** | Chose the target role and the Pace task that shapes the site; chose home page + separate pages; picked the three words, the About section, the header icons and more images (from my professor's guidance); wrote the introduction; supplied the résumé; created the GitHub repository and turned on Pages. |
+| **Me** | Chose the target role and the Pace task that shapes the site; chose home page + separate pages; picked the three words, the About section, the header icons and more images (from my professor's guidance); wrote the introduction; reviewed the first build and chose the redesign (fewer boxes and words, Poppins + Inter, navy and coral); supplied the résumé; created the GitHub repository and turned on Pages. |
 | **AI (Claude)** | Wrote the React code for both versions, the About draft (from my résumé), the automated checks and this record. Took screenshots of my projects for the cards. |
 | **Not done yet** | My photo (placeholder "MZ" for now); FixWise contribution; editing the AI-drafted About text. |
 

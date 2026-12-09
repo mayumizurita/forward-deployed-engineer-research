@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Internship | [Palantir — Commercial](./palantir-intern.md) | Chicago | Data, applications, AI workflows |
 | Internship | [Pace — FDE Intern](./pace-intern.md) | New York City, on-site | AI workflows, integrations, evaluations |
-| Internship | [Revel — Software](./revel-intern.md) | Los Angeles / San Francisco, on-site | Software and hardware integration |
+| Internship | [Revel — Software](./revel-intern.md) (closed) | Los Angeles / San Francisco, on-site | Software and hardware integration |
 | Internship | [AiStudio — FDE Intern](./aistudio-intern.md) | India, remote | Client tools, pipelines, AI APIs |
 | New graduate | [Palantir — Commercial](./palantir-grad.md) | New York City, hybrid | Customer deployments, data, applications |
 | Experienced | [Netic — FDE](./netic.md) | San Francisco, on-site | Voice / text agents, reliable systems |

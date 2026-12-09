@@ -10,14 +10,14 @@
 | --- | --- | --- |
 | [Palantir Commercial](./jobs/palantir-intern.md) | Engineering degree; one programming language | December 2027 or spring 2028 graduation |
 | [Pace](./jobs/pace-intern.md) | Software foundation, one language, a built project, clear communication | In-person NYC; 10–14 weeks |
-| [Revel Software](./jobs/revel-intern.md) | Current technical degree; C, C++ or Python; debugging and communication | 2027/2028 graduation; ITAR eligibility; on-site |
+| [Revel Software](./jobs/revel-intern.md) (closed) | Current technical degree; C, C++ or Python; debugging and communication | 2027/2028 graduation; ITAR eligibility; on-site |
 | [AiStudio](./jobs/aistudio-intern.md) | CS fundamentals, building evidence, ambiguity tolerance, business curiosity | Listed as India-remote; confirm geographic eligibility |
 
 </div>
 
 ## Timing at a glance
 
-- **[Revel](./jobs/revel-intern.md): apply by December 1, 2026, 11 p.m. Eastern.** Summer 2027; June–August.
+- **[Revel](./jobs/revel-intern.md): closed.** Deadline was December 1, 2026; posting removed by December 9. Summer 2027; June–August.
 - **[Pace](./jobs/pace-intern.md):** 10–14 weeks; May/June start. Program year and deadline not stated in the reviewed text.
 - **[Palantir](./jobs/palantir-intern.md) and [AiStudio](./jobs/aistudio-intern.md):** program dates and deadlines not established in the reviewed text. Check the originals.
 

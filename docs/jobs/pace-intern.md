@@ -7,7 +7,7 @@ next: false
 
 **Forward Deployed Engineer, Intern** · New York City · On-site internship
 
-[Original job description](https://jobs.ashbyhq.com/withpace/24c69367-3dfe-428e-98e6-0a6bf94a00e1) · P2 · Employer page and application link visible November 12, 2026.
+[Original job description](https://jobs.ashbyhq.com/withpace/24c69367-3dfe-428e-98e6-0a6bf94a00e1) · P2 · Employer page and application link visible November 12, 2026; rechecked December 9, 2026 (still open).
 
 ## Work
 

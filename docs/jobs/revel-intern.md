@@ -5,6 +5,10 @@ next: false
 
 # Revel · Software internship
 
+::: warning Closed (historical)
+Rechecked December 9, 2026: the employer page now says "Job not found." The deadline was December 1, 2026. Kept as evidence for comparison. [Update log](../sources.md#update-log)
+:::
+
 **Internship: Forward Deployed Engineer, Software** · Los Angeles / San Francisco · On-site
 
 [Original job description](https://jobs.ashbyhq.com/revel/34f97b81-c981-4c4b-9f4d-d471c33b46cc/) · P3 · Full employer page and application link visible November 12, 2026.

@@ -86,4 +86,6 @@ I asked AI to review the research and plan one decision at a time, then read and
 
 *To do:* ask a classmate to explain one user story in their own words and how they would test it. Record their answer here and what I changed in the plan because of it.
 
+**Built:** see [Portfolio Build A/B](./build.md).
+
 [Back to overview](./index.md)

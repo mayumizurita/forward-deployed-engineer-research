@@ -10,6 +10,20 @@
 | Debug & evaluate | Investigate failures, assess model behavior or troubleshoot hardware | [Pace](./jobs/pace-intern.md), [Revel](./jobs/revel-intern.md) |
 | Improve the product | Convert recurring customer needs into reusable capabilities | [Netic](./jobs/netic.md), [OpenAI](./jobs/openai.md) |
 
+## Same title, different work
+
+**Three employers use the FDE title for different daily work.** Each row paraphrases the linked job brief.
+
+| | [Palantir](./jobs/palantir-grad.md) (new grad) | [OpenAI](./jobs/openai.md) (experienced) | [Revel](./jobs/revel-intern.md) (intern, closed) |
+| --- | --- | --- | --- |
+| **What you build** | Data applications, custom apps and LLM workflows | Customer LLM systems taken into production | Software and dashboards that monitor hardware |
+| **Who you work with** | Customer users and executives, from first conversation to delivery | Customer teams across several deployments at once | Customer engineers, on their equipment |
+| **Typical problem** | Messy operational data and an unclear goal | Scoping, rollout and adoption of an AI system | Sensors, actuators and systems that fail in the field |
+| **Main technical skills** | One language (Python, Java, C++ or TypeScript), large datasets | Production frontend/backend code, LLM experience | C, C++ or Python, debugging, hardware interfaces |
+| **Direction** | Data + AI software | AI deployment at scale | Software + hardware |
+
+**One major difference:** Revel's FDE work is tied to physical hardware, while Palantir and OpenAI focus on software, data and AI systems. Someone who prefers business software over hardware (as I do) would aim at the first two.
+
 ## How responsibilities change with level
 
 **Intern:** contribute to customer projects while learning. AiStudio explicitly describes a defined workstream with senior support; Pace describes broader ownership. Mentoring arrangements vary. [AiStudio](./jobs/aistudio-intern.md) · [Pace](./jobs/pace-intern.md)

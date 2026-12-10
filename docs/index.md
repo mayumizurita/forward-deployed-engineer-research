@@ -13,6 +13,7 @@
 | Separate entry-level from experienced jobs | [Full-time & new graduate](./full-time.md) |
 | Check what I need to learn | [Skills & evidence](./skills.md) |
 | Inspect the original job descriptions | [Compare all postings](./jobs/index.md) |
+| See how I'm using this research | [Portfolio plan](./plan.md) · [Build A/B](./build.md) · [Improve](./improve.md) |
 
 ## Three findings to keep in mind
 

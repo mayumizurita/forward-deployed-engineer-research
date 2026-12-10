@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | "I would move your target role into the introduction" ([issue #1](https://github.com/mayumizurita/portfolio/issues/1)) | Added a **Target role: Forward Deployed Engineer intern at Pace** line right under my intro, linked to the posting, in both versions | [842c3df](https://github.com/mayumizurita/portfolio/commit/842c3df) |
 | "make the portfolio source code more accessible without requiring the reader to scroll to the footer" | Added a **This site's code** link next to LinkedIn and GitHub at the top of both versions | [842c3df](https://github.com/mayumizurita/portfolio/commit/842c3df) |
-| "update your individual contribution to FixWise" | Not changed yet: my part is still in progress. The case study stays labeled **In progress** and I will update it when my version is done | n/a |
+| "update your individual contribution to FixWise" | Done December 10: added my live FixWise site, both versions, my part and my three merged AutoClarity fixes, and marked the case study **Finished** | [Portfolio commits](https://github.com/mayumizurita/portfolio/commits/main) |
 
 ## 4. Retry
 
@@ -62,6 +62,6 @@ Audit by the AI on December 9, 2026, before the review:
 - **Layout:** 41 automated checks (39 before the change) pass on both versions (keyboard, 375 px phone width, accessibility scan, required links).
 - **Dates and claims fixed:** the FixWise quote now says "about $780", matching the team research (the screenshot's sample shows $760 before tax); "team of 4" was removed because the team record uses placeholder names. Still to confirm: whether Cotton Fold should say "Finished" while its own Improve stage is open.
 - **Privacy:** no phone number or personal email on the site; the full career reflection stays in Canvas.
-- **Group work:** FixWise is labeled **In progress**. On December 10 I replaced "coming soon" with my live FixWise site, both versions, my part, and links to my three fixes for AutoClarity, which Jit merged on December 10, our team's shared product. I will update the same case-study page when the team finishes.
+- **Group work:** FixWise is labeled **Finished**. On December 10 I replaced "coming soon" with my live FixWise site, both versions, my part, and links to my three fixes for AutoClarity, our team's shared product, which Jit merged on December 10. The outside-student test is still open; I will update the same case-study page if it changes anything.
 
 [Build A/B](./build.md) · [Portfolio plan](./plan.md) · [Back to overview](./index.md)

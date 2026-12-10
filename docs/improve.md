@@ -50,8 +50,8 @@
 
 | Field | Result |
 | --- | --- |
-| Same task, same reviewer, date | Asked Jit to retry on December 9 ([comment on issue #1](https://github.com/mayumizurita/portfolio/issues/1#issuecomment-7574843741)); *waiting for the reply* |
-| Did the change fix the problem? | *Pending Jit's retry* |
+| Same task, same reviewer, date | Jit, December 10, 2026 ([reply on issue #1](https://github.com/mayumizurita/portfolio/issues/1)) |
+| Did the change fix the problem? | Yes. Jit said the target role is "much clearer" in the intro and the code link near my profiles is easier to find. Jit still preferred A at first, but said B's separate case-study pages keep the information organized and "addresses my original concerns." |
 
 ## 5. Final checks
 
@@ -62,6 +62,6 @@ Audit by the AI on December 9, 2026, before the review:
 - **Layout:** 41 automated checks (39 before the change) pass on both versions (keyboard, 375 px phone width, accessibility scan, required links).
 - **Dates and claims fixed:** the FixWise quote now says "about $780", matching the team research (the screenshot's sample shows $760 before tax); "team of 4" was removed because the team record uses placeholder names. Still to confirm: whether Cotton Fold should say "Finished" while its own Improve stage is open.
 - **Privacy:** no phone number or personal email on the site; the full career reflection stays in Canvas.
-- **Group work:** FixWise is labeled **In progress**. On December 10 I replaced "coming soon" with my live FixWise site, both versions, my part, and links to my three open fixes for AutoClarity, our team's shared product. I will update the same case-study page when the team finishes.
+- **Group work:** FixWise is labeled **In progress**. On December 10 I replaced "coming soon" with my live FixWise site, both versions, my part, and links to my three fixes for AutoClarity, which Jit merged on December 10, our team's shared product. I will update the same case-study page when the team finishes.
 
 [Build A/B](./build.md) · [Portfolio plan](./plan.md) · [Back to overview](./index.md)

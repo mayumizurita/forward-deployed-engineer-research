@@ -37,7 +37,7 @@ Clean and professional: white background, one dark text color, one accent color,
 | # | Story | Check |
 | --- | --- | --- |
 | 1 | As a recruiter, I want to see the target role and what I can do within the first screen, so I can decide whether to keep reading. | On a phone, the role and a one-line summary are visible without scrolling. |
-| 2 | As a recruiter, I want to open the T-shirt store case study and try the live store, so I can see a working project. | From the home page, reach the live store in two taps or fewer; a demo order works. |
+| 2 | As a recruiter, I want to open the T-shirt store case study and try the live store, so I can see a working project. | On a phone, reach the live store from the home page in two taps or fewer. Choose size M, quantity 2: the total shows **$56.00**. Place the demo order: a confirmation with a reference like `CF-YYYYMMDD-XXXX` appears. Reload: the same reference and $56.00 are still in order history. *(Revised after classmate feedback, see below.)* |
 | 3 | As a teammate's reader, I want to find what I built in the FixWise group project and open the code on a phone. | On a phone, open the FixWise case study, find "My contribution," and open the repository. The page says the project is in progress. |
 | 4 | As a hiring engineer, I want links to my GitHub, LinkedIn and all three repositories in one place. | Every link opens the right page: [GitHub](https://github.com/mayumizurita), [LinkedIn](https://www.linkedin.com/in/mayumi-zurita-6a15633a8/), [T-shirt repo](https://github.com/mayumizurita/is117brand_studio), [FixWise repo](https://github.com/mayumizurita/fixwise-car-repair-research), portfolio repo. |
 | 5 | As a recruiter, I want to view or download my résumé without hunting for it. | The résumé opens from the navigation on every page, on desktop and phone. |
@@ -84,7 +84,16 @@ I asked AI to review the research and plan one decision at a time, then read and
 
 ## Classmate feedback
 
-*To do:* ask a classmate to explain one user story in their own words and how they would test it. Record their answer here and what I changed in the plan because of it.
+Requested in [issue #6](https://github.com/mayumizurita/forward-deployed-engineer-research/issues/6). **Reviewer:** Jit380, December 10, 2026.
+
+| | |
+| --- | --- |
+| **Story chosen** | #2 (reach the live T-shirt store and try it) |
+| **Their explanation** | A recruiter wants to open the Cotton Fold case study and try the real store, to see a working product rather than just read about it. |
+| **How they would test it** | On a phone: open Cotton Fold, reach the live store in two taps, choose size M, add two shirts, complete the demo checkout, refresh and check the order is still there. |
+| **Their suggestion** | Make the pass criteria more specific: the expected total, the order confirmation and whether the order stays after refreshing. Keep **Live site** and **View code** buttons clearly visible. |
+
+**What I changed:** story #2's check now names the exact result to look for: total $56.00 for size M × 2, a confirmation reference, and the same reference and total after a reload. The Live site and View code buttons were added to every project in the build.
 
 **Built:** see [Portfolio Build A/B](./build.md).
 

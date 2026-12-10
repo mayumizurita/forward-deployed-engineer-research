@@ -25,7 +25,14 @@
 | Where they looked first / hesitated | Started with Version A; hesitated on the target role (About section) and on this site's code (footer) |
 | Which version they'd use and why | Version A, "for quickly reviewing a candidate"; said B is organized and useful for exploring each project |
 
-**Swap:** I reviewed my classmate's portfolio in return. *Pending: link to the issue I opened on their repository.*
+**Swap:** I reviewed Jit's portfolio in return, with the same task, on a laptop on December 10, 2026: [issue #12 on Jit's repository](https://github.com/Jit380/is117005-portfolio-research/issues/12).
+
+| What I found | My suggestion |
+| --- | --- |
+| Target role names two fields, not a specific job | Name one target role or posting |
+| Résumé only through "Request my résumé" (GitHub sign-in) | Add a public résumé PDF or download link |
+| AutoClarity has no finished / in-progress label | Add a status label |
+| Portfolio code only in the footer; button order differs between cards | Put the code link near the top and keep buttons in the same order |
 
 ## 2. Chosen layout
 
@@ -55,6 +62,6 @@ Audit by the AI on December 9, 2026, before the review:
 - **Layout:** 41 automated checks (39 before the change) pass on both versions (keyboard, 375 px phone width, accessibility scan, required links).
 - **Dates and claims fixed:** the FixWise quote now says "about $780", matching the team research (the screenshot's sample shows $760 before tax); "team of 4" was removed because the team record uses placeholder names. Still to confirm: whether Cotton Fold should say "Finished" while its own Improve stage is open.
 - **Privacy:** no phone number or personal email on the site; the full career reflection stays in Canvas.
-- **Group work:** FixWise is labeled **In progress**, and my part says "coming soon". I will update the same case-study page when the team finishes.
+- **Group work:** FixWise is labeled **In progress**. On December 10 I replaced "coming soon" with my live FixWise site, both versions, my part, and links to my three open fixes for AutoClarity, our team's shared product. I will update the same case-study page when the team finishes.
 
 [Build A/B](./build.md) · [Portfolio plan](./plan.md) · [Back to overview](./index.md)

@@ -31,7 +31,7 @@
 | --- | --- |
 | Introduction: study, interests, next opportunity | Home intro and About (both) |
 | T-shirt case study: working site, repository, choices, checks | Cotton Fold case study |
-| Group case study: site/repository, actual contribution | FixWise case study, labeled **In progress**; my contribution is **Pending** until my second version is done |
+| Group case study: site/repository, actual contribution | FixWise case study, labeled **In progress**; my contribution is **Pending** until my second version is done. *Updated December 10: now labeled **Finished**, with my part filled in (see [Improve](./improve.md)).* |
 | Portfolio source | Header, footer and contact links to the portfolio repository |
 | GitHub, LinkedIn, readable résumé | Header icons, About, Résumé page and PDF (public version without phone or email) |
 | Contact and review | **Get in touch** section (LinkedIn message, or a public GitHub issue for site feedback); classmate test in issue #1, retest in Improve |

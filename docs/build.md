@@ -6,7 +6,7 @@
 
 | What | Link |
 | --- | --- |
-| **Version B:** home page + separate pages (planned choice) | [mayumizurita.github.io/portfolio/](https://mayumizurita.github.io/portfolio/) |
+| **Version B:** home page + separate pages (final choice) | [mayumizurita.github.io/portfolio/](https://mayumizurita.github.io/portfolio/) |
 | **Version A:** one long page | [mayumizurita.github.io/portfolio/one-page.html](https://mayumizurita.github.io/portfolio/one-page.html) |
 | Repository | [github.com/mayumizurita/portfolio](https://github.com/mayumizurita/portfolio) |
 | Setup | [README → Run it](https://github.com/mayumizurita/portfolio#run-it): `npm ci`, `npm run dev`; `npm run build` then `npm run check` runs every check |
@@ -69,11 +69,11 @@ Automated checks run by the AI on December 9, 2026 in Chromium against the built
 
 Published site opened in a browser on December 9 after each update: both versions load, all images (including my headshot and work photo) show, the résumé PDF opens. A passing accessibility scan is not full accessibility proof.
 
-**Classmate test (no coaching):** *Pending.* Task in [issue #1](https://github.com/mayumizurita/portfolio/issues/1): find both projects, my part and my résumé, then open my profiles and code, in both versions.
+**Classmate test (no coaching):** Done by Jit (Jit380) on a laptop, December 9, 2026, in [issue #1](https://github.com/mayumizurita/portfolio/issues/1). Jit finished all six tasks in both versions without help. Both times Jit found my target role only in the About section, found the portfolio's code only in the footer, and saw that my FixWise part is still "coming soon". Jit preferred Version A for quickly scanning a candidate, and said Version B is organized and useful for exploring each project.
 
-## Provisional choice
+## Final choice
 
-**Version B (home page + separate pages)**, as planned. A recruiter can open just the project they care about, and each page is short on a phone. *To confirm after the classmate test.*
+**Version B (home page + separate pages).** I chose B because separate pages keep each project organized and easy to explore, and the header gets a recruiter anywhere in one click. My classmate preferred A for a quick scan, so in [Improve](./improve.md) I moved the target role and the site's code link to the top of the home page, which gives B the quick overview Jit wanted.
 
 **Next:** [Portfolio Improve](./improve.md).
 
